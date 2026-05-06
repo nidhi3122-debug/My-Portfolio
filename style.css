@@ -1,0 +1,296 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #0d0d0d;
+  color: #fff;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+#particles-js {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  background: rgba(30, 0, 0, 0.9);
+  padding: 15px;
+}
+
+nav ul li a {
+  position: relative;
+  color: #fff;
+  margin: 0 20px;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+nav ul li a::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 100%;
+  height: 2px;
+  background: #ff4d4d;
+  transform: scaleX(0);
+  transition: transform 0.3s ease;
+}
+
+nav ul li a:hover::after {
+  transform: scaleX(1);
+}
+
+.hero {
+  text-align: center;
+  padding: 120px 20px;
+}
+
+.hero-buttons button {
+  margin: 10px;
+  padding: 12px 25px;
+  background: #ff4d4d;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hero-buttons button:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 20px #ff4d4d;
+}
+
+.center-section {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.projects-grid {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.project-card {
+  background: rgba(40, 0, 0, 0.9);
+  padding: 20px;
+  border-radius: 10px;
+  width: 250px;
+  text-align: center;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-10px);
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  width: 300px;
+  margin: auto;
+}
+
+form input, form textarea {
+  margin: 10px 0;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+}
+
+form button {
+  background: #ff4d4d;
+  color: #fff;
+  border: none;
+  padding: 12px;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+form button:hover {
+  transform: scale(1.1);
+}
+
+/* Modal Styling */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 100;
+  left: 0; top: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.8);
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content {
+  background: #1a1a1a;
+  padding: 30px;
+  border-radius: 10px;
+  text-align: center;
+  width: 400px;
+  position: relative;
+  animation: fadeIn 0.5s ease;
+}
+
+.modal-content a {
+  display: inline-block;
+  margin: 10px;
+  padding: 10px 20px;
+  background: #ff4d4d;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.close {
+  position: absolute;
+  top: 15px; right: 20px;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+@keyframes fadeIn {
+  from {opacity: 0; transform: scale(0.9);}
+  to {opacity: 1; transform: scale(1);}
+}
+
+/* Existing styles above... */
+
+.music-controls {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+}
+
+.music-controls button {
+  background: #ff4d4d;
+  color: #fff;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.music-controls button:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 15px #ff4d4d;
+}
+
+.about-box {
+  background: rgba(40, 0, 0, 0.9);
+  padding: 40px;
+  border-radius: 15px;
+  max-width: 600px;
+  margin: auto;
+  box-shadow: 0 0 25px rgba(255, 77, 77, 0.6);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.about-box:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 40px rgba(255, 77, 77, 0.9);
+}
+
+.about-box h2 {
+  margin-bottom: 20px;
+  color: #ff4d4d;
+  font-size: 2rem;
+}
+
+.about-box p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+/* Box styling for About, Projects, Contact */
+.info-box {
+  background: rgba(40, 0, 0, 0.9);
+  padding: 40px;
+  border-radius: 15px;
+  max-width: 900px;
+  margin: auto;
+  box-shadow: 0 0 25px rgba(255, 77, 77, 0.6);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.info-box:hover {
+  transform: scale(1.02);
+  box-shadow: 0 0 40px rgba(255, 77, 77, 0.9);
+}
+
+.info-box h2 {
+  margin-bottom: 20px;
+  color: #ff4d4d;
+  font-size: 2rem;
+}
+
+.info-box p, .info-box form {
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+/* Gradient Box Styling */
+.gradient-box {
+  background: linear-gradient(135deg, rgba(255,77,77,0.15), rgba(77,0,0,0.7));
+  padding: 40px;
+  border-radius: 15px;
+  max-width: 900px;
+  margin: auto;
+  box-shadow: 0 0 25px rgba(255, 77, 77, 0.6);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.5s ease;
+}
+
+.gradient-box:hover {
+  transform: scale(1.02);
+  box-shadow: 0 0 40px rgba(255, 77, 77, 0.9);
+  background: linear-gradient(135deg, rgba(255,77,77,0.3), rgba(77,0,0,0.9));
+}
+
+.gradient-box h2 {
+  margin-bottom: 20px;
+  color: #ff4d4d;
+  font-size: 2rem;
+}
+
+.gradient-box p, .gradient-box form {
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+.profile-pic {
+  width: 200px;              /* slightly larger */
+  height: 200px;
+  object-fit: cover;          /* crops nicely inside the circle */
+  border-radius: 50%;         /* makes it round */
+  border: 5px solid #ff4d4d;  /* glowing red border */
+  box-shadow: 0 0 30px rgba(255, 77, 77, 0.6);
+  margin-bottom: 25px;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.profile-pic:hover {
+  transform: scale(1.08);
+  box-shadow: 0 0 50px rgba(255, 77, 77, 0.9);
+}
+
+@keyframes pulseGlow {
+  0% { box-shadow: 0 0 20px rgba(255,77,77,0.6); }
+  50% { box-shadow: 0 0 40px rgba(255,77,77,1); }
+  100% { box-shadow: 0 0 20px rgba(255,77,77,0.6); }
+}
+
+.profile-pic {
+  animation: pulseGlow 3s infinite;
+}
+
+

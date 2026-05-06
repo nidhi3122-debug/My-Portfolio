@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nidhi | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- AOS (Scroll Animations) -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+
+  <!-- Typed.js -->
+  <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+
+  <!-- Vanilla Tilt -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.7.0/vanilla-tilt.min.js"></script>
+
+  <!-- Particles.js -->
+  <script src="https://cdn.jsdelivr.net/npm/particles.js"></script>
+</head>
+<body>
+  <!-- Animated Background -->
+  <div id="particles-js"></div>
+
+  <!-- Navigation -->
+  <nav>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Featured Work</a></li>
+      <li><a href="#contact">Get In Touch</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+<section id="home" class="hero">
+  <div class="hero-content">
+    <img src="nidhi.jpg" alt="Nidhi" class="profile-pic">
+    <h1>Hi, I'm Nidhi</h1>
+    <span id="typed"></span>
+    <div class="hero-buttons">
+      <button>Hire Me</button>
+      <button>Download CV</button>
+    </div>
+  </div>
+</section>
+
+  <!-- About Section -->
+<section id="about" class="center-section" data-aos="fade-up">
+  <div class="info-box gradient-box">
+    <h2>About Me</h2>
+    <p>
+      I’m a passionate developer focused on creating beautiful, functional, and user-centered digital experiences.
+      I love working with modern web technologies and building projects that combine creativity with clean code.
+    </p>
+  </div>
+</section>
+
+<!-- Projects Section -->
+<section id="projects" class="center-section" data-aos="zoom-in">
+  <div class="info-box gradient-box">
+    <h2>Featured Work</h2>
+    <div class="projects-grid">
+      <div class="project-card" data-tilt data-modal="modal1">
+        <h3>Restaurant Website</h3>
+        <p>A modern food ordering and reservation platform.</p>
+      </div>
+      <div class="project-card" data-tilt data-modal="modal2">
+        <h3>First ML Project</h3>
+        <p>Machine Learning project with predictive modeling.</p>
+      </div>
+      <div class="project-card" data-tilt data-modal="modal3">
+        <h3>Student Progress Tracker</h3>
+        <p>Web app to track student performance with analytics.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="center-section" data-aos="fade-up">
+  <div class="info-box gradient-box">
+    <h2>Get In Touch</h2>
+    <form action="send_mail.php" method="POST">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="email" placeholder="Your Email" required>
+      <textarea name="message" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </div>
+</section>
+
+<!-- Music Player -->
+<audio id="bg-music" autoplay loop>
+  <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+  Your browser does not support the audio element.
+</audio>
+
+<div class="music-controls">
+  <button onclick="toggleMusic()">🎶 Toggle Music</button>
+</div>
+
+
+  <!-- Modals -->
+  <div id="modal1" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h2>Restaurant Website</h2>
+      <p>A responsive restaurant website with menu, reservations, and online ordering.</p>
+      <a href="https://github.com/yourusername/restaurant" target="_blank">GitHub</a>
+      <a href="https://yourrestaurantdemo.com" target="_blank">Live Demo</a>
+    </div>
+  </div>
+
+  <div id="modal2" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h2>First ML Project</h2>
+      <p>Machine Learning project showcasing predictive modeling and data visualization.</p>
+      <a href="https://github.com/yourusername/mlproject" target="_blank">GitHub</a>
+      <a href="https://yourmlprojectdemo.com" target="_blank">Live Demo</a>
+    </div>
+  </div>
+
+  <div id="modal3" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h2>Student Progress Tracker</h2>
+      <p>Web app to track student performance with charts and analytics.</p>
+      <a href="https://github.com/yourusername/progresstracker" target="_blank">GitHub</a>
+      <a href="https://yourprogresstrackerdemo.com" target="_blank">Live Demo</a>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>AOS.init();</script>
+</body>
+</html>
